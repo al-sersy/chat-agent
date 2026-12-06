@@ -6,6 +6,7 @@
 
 > A streaming AI chat interface where you can watch the model think — tool calls appear live, results populate in real time, and every step of the agent loop is visible in the UI.
 
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Vue](https://img.shields.io/badge/Vue_3-4fc08d?logo=vue.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
