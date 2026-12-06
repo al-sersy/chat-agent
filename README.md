@@ -13,6 +13,7 @@
 ![Python](https://img.shields.io/badge/Python_3.11+-3776ab?logo=python&logoColor=white)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6e40c9?logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP_Filesystem-e07800?logoColor=white)
+[![CI](https://github.com/al-sersy/chat-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/al-sersy/chat-agent/actions/workflows/ci.yml)
 
 ---
 
